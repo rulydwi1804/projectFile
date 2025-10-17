@@ -1,0 +1,3 @@
+Halo, SMKN 1 Boyolangu!
+Belajar file handling di C++.
+Tambahan data baru.
